@@ -12,6 +12,7 @@
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="/styles.css">
   <script src="/js/lead-form.js" defer></script>
+  <script src="/assets/js/quote-wizard.js" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -35,6 +36,7 @@
     <li><a href="/why-choose-us/">Why Choose Us</a></li>
     <li><a href="/insured-and-bonded/">Insured &amp; Bonded</a></li>
     <li><a href="/faq/">FAQ</a></li>
+    <li><a href="/blog/">Blog</a></li>
     <li><a href="/request-a-quote/">Get a Quote</a></li>
   </ul>
 </nav>
@@ -54,42 +56,15 @@
       <div class="main-content">
         <section>
           <p>Every quote we provide is written, line-itemised, and tied to a specific scope of work. You receive a document you can compare against other bids side by side. We do not give ballpark figures over the phone without understanding your facility — either a walkthrough or a detailed description is required before we commit to a price.</p>
-          <div class="quote-form-box">
-  <h2>Free Quote — Next Business Day</h2>
-  <div class="form-group">
-    <label for="name">Your name</label>
-    <input type="text" id="name" name="name" autocomplete="name" required>
-  </div>
-  <div class="form-group">
-    <label for="company">Company / facility name</label>
-    <input type="text" id="company" name="company" required>
-  </div>
-  <div class="form-group">
-    <label for="phone">Phone number</label>
-    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
-  </div>
-  <div class="form-group">
-    <label for="email">Email address</label>
-    <input type="email" id="email" name="email" autocomplete="email" required>
-  </div>
-  <div class="form-group">
-    <label for="sqft">Approximate square footage</label>
-    <select id="sqft" name="sqft">
-      <option value="">Select size</option>
-      <option>Under 2,000 sq ft</option>
-      <option>2,000–5,000 sq ft</option>
-      <option>5,000–10,000 sq ft</option>
-      <option>10,000–25,000 sq ft</option>
-      <option>Over 25,000 sq ft</option>
-    </select>
-  </div>
-  <div class="form-group">
-    <label for="notes">Anything else we should know?</label>
-    <textarea id="notes" name="notes"></textarea>
-  </div>
-  <button type="button" class="btn-primary">Request Free Quote</button>
-  <p class="form-note">We call back by next business day. No obligation.</p>
-</div>
+          <form data-quote-wizard novalidate class="quote-form-box">
+            <div data-wizard-progress></div>
+            <div data-wizard-steps></div>
+            <p data-wizard-status role="alert"></p>
+            <div data-wizard-nav class="wiz-nav">
+              <button type="button" data-wizard-back hidden>Back</button>
+              <button type="button" data-wizard-next>Next</button>
+            </div>
+          </form>
           <p style="margin-top:24px;"><strong>Prefer to call?</strong> Reach us at <a href="tel:8669588773">(866) 958-8773</a>, Mon–Fri 8:30am–5:00pm.</p>
         </section>
         <section>
@@ -142,6 +117,7 @@
         <li><a href="/insured-and-bonded/">Insured &amp; Bonded</a></li>
         <li><a href="/why-choose-us/">Why Choose Us</a></li>
         <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/blog/">Blog</a></li>
         <li><a href="/contact/">Contact</a></li>
         <li><a href="/request-a-quote/">Get a Quote</a></li>
       </ul>
@@ -150,6 +126,7 @@
   <div class="footer-bottom">
     <p>&copy; 2025 Hampton Office Cleaning. All rights reserved. Serving Hampton, MN and surrounding areas within 25 miles.</p>
     <p>(866) 958-8773 &nbsp;&bull;&nbsp; ops@thequotemasters.com</p>
+    <p>Built and Maintained by <a href="https://infin8content.com/">Infin8Content</a></p>
   </div>
 </footer>
 </body>
